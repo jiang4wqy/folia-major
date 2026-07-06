@@ -33,11 +33,11 @@ describe('visualizer registry', () => {
         expect(hasVisualizerMode('classic')).toBe(true);
         expect(hasVisualizerMode('fume')).toBe(true);
         expect(hasVisualizerMode('missing-mode')).toBe(false);
-        expect(DEFAULT_VISUALIZER_MODE).toBe('classic');
+        expect(DEFAULT_VISUALIZER_MODE).toBe('pulsewave');
     });
 
-    it('falls back to classic for an unknown lookup', () => {
-        expect(getVisualizerRegistryEntry('missing-mode').mode).toBe('classic');
+    it('falls back to the default mode for an unknown lookup', () => {
+        expect(getVisualizerRegistryEntry('missing-mode').mode).toBe('pulsewave');
     });
 
     it('uses label fallback when the translation key is missing', () => {

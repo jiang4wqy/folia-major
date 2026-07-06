@@ -44,7 +44,7 @@ const { entries: VISUALIZER_REGISTRY, byMode: VISUALIZER_REGISTRY_BY_MODE } =
 
 export { VISUALIZER_REGISTRY };
 
-export const DEFAULT_VISUALIZER_MODE: VisualizerMode = 'classic';
+export const DEFAULT_VISUALIZER_MODE: VisualizerMode = 'pulsewave';
 
 export const hasVisualizerMode = (mode: string | null | undefined): mode is VisualizerMode =>
     Boolean(mode && VISUALIZER_REGISTRY_BY_MODE[mode as VisualizerMode]);
