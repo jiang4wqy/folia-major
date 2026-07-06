@@ -178,6 +178,7 @@ export default {
     "visualizerMonet": "莫奈",
     "visualizerCappella": "群唱",
     "visualizerTilt": "倾诉",
+    "visualizerPulsewave": "脉冲波",
     "cadenzeTuning": "心象参数",
     "resetVisualizerTuning": "重置歌词动画参数",
     "livePreview": "实时预览",

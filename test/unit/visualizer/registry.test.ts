@@ -19,6 +19,7 @@ describe('visualizer registry', () => {
             'tilt',
             'monet',
             'cappella',
+            'pulsewave',
         ]);
     });
 

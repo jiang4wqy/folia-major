@@ -178,6 +178,7 @@ export default {
     "visualizerMonet": "Monet",
     "visualizerCappella": "Cappella",
     "visualizerTilt": "Tilt",
+    "visualizerPulsewave": "Pulsewave",
     "cadenzeTuning": "Mindscape Tuning",
     "resetVisualizerTuning": "Reset Lyrics Animation Tuning",
     "livePreview": "Live preview",
